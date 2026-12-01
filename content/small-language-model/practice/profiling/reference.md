@@ -22,7 +22,7 @@
 
 ## Notebook Section Map
 
-The runnable Portuguese notebook lives at [`slm-python-profiling.ipynb`](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/notebooks/profiling/slm-python-profiling.ipynb). Every wiki page maps directly to its sections and code cells (`@title`):
+The runnable Portuguese notebook lives at [`slm-python-profiling.ipynb`](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/chapters/07-10-profiling-and-optimization/slm-python-profiling.ipynb). Every wiki page maps directly to its sections and code cells (`@title`):
 
 | Wiki page | Notebook section (Portuguese title) | Main code cells (`@title`) |
 |---|---|---|
@@ -36,7 +36,7 @@ The runnable Portuguese notebook lives at [`slm-python-profiling.ipynb`](https:/
 ## Provenance and Validation Boundaries
 
 - **Two distinct local datasets:** historical **20 Oct 2026** measurements (Apple M4 CPU, fixed-shape 69-token graph) and consolidated **25 Nov 2026** measurements (virtualized Linux ARM64 container, 6.5 GiB RAM cap, dynamic sequence axis, **14/14 main-path cells** succeeded; **the optional FP16 appendix failed** due to out-of-memory above 6.5 GiB).
-- **Raw 25 Nov 2026 generation logs:** preserved in [`generated-responses.json`](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/content/small-language-model/practice/profiling/data/generated-responses.json).
+- **Raw 25 Nov 2026 generation logs:** preserved in [`generated-responses.json`](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/content/small-language-model/practice/profiling/data/generated-responses.json).
 - **Explicit non-claims:** execution on Google Colab has not been verified for the consolidated notebook; the three validation tasks do not constitute a general code-generation benchmark; energy consumption and memory bandwidth were not measured locally, and no empirical four-metric local Pareto comparison was built.
 
 ## Primary References
@@ -57,4 +57,4 @@ The runnable Portuguese notebook lives at [`slm-python-profiling.ipynb`](https:/
 11. **Cai, Guanyu et al.** *Is Your NPU Ready for LLMs?*, v2, Oct 2026, accepted at SIGMETRICS 2027 ([arXiv:2607.05475v2](https://arxiv.org/abs/2607.05475v2)).
 12. **Harada, Tomohiro; Alba, Enrique; Luque, Gabriel.** *Profiling Lightweight Large Language Models*, preprint v1, Jul 2026 ([arXiv:2607.20806](https://arxiv.org/abs/2607.20806)).
 
-The machine-readable [run summary](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/content/small-language-model/practice/profiling/data/run-summary.json) records the measured scope, environment, source hashes, and limitations.
+The machine-readable [run summary](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/content/small-language-model/practice/profiling/data/run-summary.json) records the measured scope, environment, source hashes, and limitations.

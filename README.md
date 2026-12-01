@@ -1,31 +1,63 @@
 # IAG-2026-SLM · Small Language Models (PPGI058 / UFAL)
 
-Repositório da equipe de **Small Language Models (SLMs)** na disciplina *Inteligência Artificial Generativa* (PPGI058 · IC / UFAL · 2026.2).
+Repositório da equipe de **Small Language Models (SLMs)** na disciplina *Inteligência Artificial Generativa* (PPGI058 · IC / UFAL · 2026.2), baseado no livro *Domain-Specific Small Language Models: Efficient AI for Local Deployment* (Guglielmo Iozzia, Manning, 2026).
 
-## Contribuição atual: Profiling e otimização de SLMs na CPU
+Este repositório reúne:
+1. **Os materiais originais da equipe organizados por capítulo** em [`chapters/`](chapters/) (slides, notebooks executáveis e demos de deploy).
+2. **A documentação consolidada e ordenada por capítulo para a wiki da disciplina** em [`content/small-language-model/`](content/small-language-model/) e [`integration/`](integration/), pronta para integração via Pull Request em [`victorflll/PPGI058-INTELIGENCIA-ARTIFICIAL-GENERATIVA`](https://github.com/victorflll/PPGI058-INTELIGENCIA-ARTIFICIAL-GENERATIVA).
 
-Este repositório reúne a versão de publicação em inglês do guia prático de profiling de SLMs em CPU com ONNX Runtime (aplicado ao `Qwen/Qwen2.5-Coder-0.5B-Instruct`, baseado nos Capítulos 10 e 7 de *Domain-Specific Small Language Models*, Guglielmo Iozzia, Manning, 2026), acompanhada do notebook executável e dos metadados para futura integração na wiki oficial da disciplina.
+---
 
-### Arquivos principais
+## Conteúdo Ordenado por Capítulo
 
-- **Guia da wiki (ponto de entrada):** [content/small-language-model/practice/profiling/overview.md](content/small-language-model/practice/profiling/overview.md)
-  - Rotas da seção `profiling`:
-    - [overview.md](content/small-language-model/practice/profiling/overview.md) (visão geral, preparo, orçamento de CPU e exemplo mínimo)
-    - [measurement.md](content/small-language-model/practice/profiling/measurement.md) (caso Qwen, prefill/decode, cache KV, cronômetro pareado e leitura do profiler)
-    - [optimization.md](content/small-language-model/practice/profiling/optimization.md) (Lei de Amdahl, otimização de grafo, quantização dinâmica INT8 e contraexemplo FP16)
-    - [validation.md](content/small-language-model/practice/profiling/validation.md) (validação em três tarefas, contenção AST/subprocesso e limites metodológicos)
-    - [beyond-the-book.md](content/small-language-model/practice/profiling/beyond-the-book.md) (hipóteses para o ensaio de 25/11/2026, Roofline, FlashAttention, speculative decoding, estudos de 2026 e fronteira de Pareto)
-    - [exercises.md](content/small-language-model/practice/profiling/exercises.md) (oito exercícios comentados em blocos expansíveis)
-    - [reference.md](content/small-language-model/practice/profiling/reference.md) (glossário operacional, mapa do notebook, proveniência e referências primárias)
-  - Figuras históricas (20/10/2026): `content/small-language-model/practice/profiling/figures/`
-  - Respostas brutas (25/11/2026): [content/small-language-model/practice/profiling/data/generated-responses.json](content/small-language-model/practice/profiling/data/generated-responses.json)
-- **Notebook executável de profiling (em português):** [notebooks/profiling/slm-python-profiling.ipynb](notebooks/profiling/slm-python-profiling.ipynb)
-- **Notebook anterior da equipe (preservado sem alterações):** `notebook-geraldo-cap1e2.ipynb`
-- **Integração futura com a wiki upstream:** [integration/README.md](integration/README.md) e fragmento de navegação [integration/small-language-model.json](integration/small-language-model.json)
+| Capítulos | Tema | Apresentador | Pasta no Repositório | Página da Wiki (EN) |
+|---|---|---|---|---|
+| **Cap. 1–2** | Small Language Models, especialização de domínio e LoRA no BERTimbau | Geraldo de Oliveira Santos Neves Neto | [`chapters/01-02-slm-and-domain-specialization/`](chapters/01-02-slm-and-domain-specialization/) | [`01-02-slm-domain-specialization.md`](content/small-language-model/chapters/01-02-slm-domain-specialization.md) |
+| **Cap. 4–5** | Inferência, KV cache, memory-bound × compute-bound, ONNX e ONNX Runtime | Luiz Paulo Barroca | [`chapters/04-05-inference-and-onnx/`](chapters/04-05-inference-and-onnx/) | [`04-05-inference-and-onnx.md`](content/small-language-model/chapters/04-05-inference-and-onnx.md) |
+| **Cap. 6 e 9** | Benchmark de quantização (FP16, INT8, NF4, GPTQ, GGUF) e FlexGen / SmoothQuant / BitNet | Gustavo Domingos de Oliveira | [`chapters/06-09-quantization-and-advanced/`](chapters/06-09-quantization-and-advanced/) | [`06-09-quantization-and-advanced.md`](content/small-language-model/chapters/06-09-quantization-and-advanced.md) |
+| **Cap. 7 e 10** | Profiling de SLMs em CPU com ONNX Runtime, Lei de Amdahl, otimização de grafo e INT8/FP16 | Dante de Araújo Costa | [`chapters/07-10-profiling-and-optimization/`](chapters/07-10-profiling-and-optimization/) | [`practice/profiling/overview.md`](content/small-language-model/practice/profiling/overview.md) (7 páginas) |
+| **Cap. 11–12** | Deploy em produção (FastAPI + ONNX), laptop (GGUF + Ollama) e Android (MLC LLM / TVM) | Fernando Souza | [`chapters/11-12-deployment-and-edge/`](chapters/11-12-deployment-and-edge/) | [`11-12-deployment-and-edge.md`](content/small-language-model/chapters/11-12-deployment-and-edge.md) |
+| **Cap. 13** | Implementação de RAG local com PyMuPDF, `multilingual-e5-base`, LanceDB e Llama 3.2 3B | Jordan Santos | [`chapters/13-rag/`](chapters/13-rag/) | [`13-rag.md`](content/small-language-model/chapters/13-rag.md) |
 
-## Status atual e limites registrados
+> Os Capítulos 3 e 8 do livro não tiveram apresentações dedicadas nesta edição do seminário.
 
-- **Percurso principal do notebook:** 14 de 14 células executadas com o modelo Qwen real em 25/11/2026 em contêiner Linux ARM64 local (limite de 6,5 GiB de RAM, sem swap), usando exportação única com eixo de sequência dinâmico (`dynamic_axes`).
-- **Apêndice opcional FP16:** incompleto sob 6,5 GiB de RAM (a conversão FP16 excedeu a memória disponível).
-- **Google Colab e GitHub Pages:** esta versão consolidada **não** foi verificada no Google Colab, e este repositório **não** publica um site GitHub Pages próprio; as páginas Markdown foram preparadas para futura integração na wiki oficial da disciplina (`victorflll/PPGI058-INTELIGENCIA-ARTIFICIAL-GENERATIVA`) seguindo [integration/README.md](integration/README.md).
-- **Registro histórico (20/10/2026):** os tempos, tabelas e gráficos rotulados como 20/10/2026 vêm de um ensaio anterior em MacBook Apple M4 com grafo de formas fixas e são mantidos separados da execução de 25/11/2026.
+---
+
+## Estrutura do Repositório
+
+```text
+IAG-2026-SLM/
+├── README.md
+├── chapters/
+│   ├── 01-02-slm-and-domain-specialization/
+│   │   ├── Small Language Models — Capítulos 1 e 2.pdf
+│   │   └── notebook-geraldo-cap1e2.ipynb
+│   ├── 04-05-inference-and-onnx/
+│   │   └── caps4e5_exemplos.ipynb
+│   ├── 06-09-quantization-and-advanced/
+│   │   └── cap6e9_quantizacao_benchmark.ipynb
+│   ├── 07-10-profiling-and-optimization/
+│   │   └── slm-python-profiling.ipynb
+│   ├── 11-12-deployment-and-edge/
+│   │   ├── apresentacao_slms_deploy.ipynb
+│   │   ├── guia.md
+│   │   ├── assets/
+│   │   ├── demo1_cloud_onnx/
+│   │   ├── demo2_local_gguf/
+│   │   └── demo3_android_mlc/
+│   └── 13-rag/
+│       └── cap13_implementacao_rag.ipynb
+├── content/
+│   └── small-language-model/          # Conteúdo pronto para a wiki (GitHub Pages)
+│       ├── overview.md
+│       ├── chapters/
+│       ├── practice/profiling/
+│       └── team/team.md
+└── integration/
+    ├── README.md                      # Guia passo a passo para abrir o PR na wiki upstream
+    └── small-language-model.json      # Fragmento do nó SLM para content/structure.json
+```
+
+## Próximo Passo: Integração com a Wiki da Disciplina
+
+Siga as instruções em [`integration/README.md`](integration/README.md) para validar o preview local via HTTP e abrir o Pull Request em `victorflll/PPGI058-INTELIGENCIA-ARTIFICIAL-GENERATIVA`.
