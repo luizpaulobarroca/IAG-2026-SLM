@@ -1,7 +1,7 @@
 # Ch. 4–5 · Running Inference and Exploring ONNX
 
 **Presenter:** Luiz Paulo Barroca  
-**Source material:** [Runnable notebook (`caps4e5_exemplos.ipynb`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/chapters/04-05-inference-and-onnx/caps4e5_exemplos.ipynb)  
+**Source material:** [Runnable notebook (`caps4e5_exemplos.ipynb`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/chapters/04-05-inference-and-onnx/caps4e5_exemplos.ipynb)  
 **Book reference:** Guglielmo Iozzia, *Domain-Specific Small Language Models* (Manning, 2026), Chapters 4 and 5.
 
 ---

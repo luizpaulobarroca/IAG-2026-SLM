@@ -1,7 +1,7 @@
 # Ch. 13 · Retrieval-Augmented Generation (RAG) with LanceDB and Llama 3.2 3B
 
 **Presenter:** Jordan Santos  
-**Source material:** [Runnable notebook (`cap13_implementacao_rag.ipynb`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/chapters/13-rag/cap13_implementacao_rag.ipynb)  
+**Source material:** [Runnable notebook (`cap13_implementacao_rag.ipynb`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/chapters/13-rag/cap13_implementacao_rag.ipynb)  
 **Book reference:** Guglielmo Iozzia, *Domain-Specific Small Language Models* (Manning, 2026), Chapter 13.
 
 ---

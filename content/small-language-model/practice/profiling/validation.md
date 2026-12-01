@@ -43,7 +43,7 @@ Careful reading of this table is essential:
 - All six generations terminated cleanly via EOS (no truncation at 128 tokens).
 - On `FP32/sinal`, the model wrote `def sinal(numero): ...` followed by `# Example usage:` and three `print(...)` calls, triggering the structural rejection `Esperada exatamente uma função e nada mais.`. The raw `0/6` entry represents **unexecuted test cases**, not six demonstrably wrong calculations.
 - In that pre-execution rejection, `contrato=False` is simply a validator default convention and does not prove that the generated function name itself was wrong. Moreover, the `contrato` column verifies only the function name, not the entire interface.
-- These three tiny tasks do **not** establish universal superiority of INT8 over FP32. Inspect all six full outputs and per-case logs in [`generated-responses.json`](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/content/small-language-model/practice/profiling/data/generated-responses.json).
+- These three tiny tasks do **not** establish universal superiority of INT8 over FP32. Inspect all six full outputs and per-case logs in [`generated-responses.json`](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/content/small-language-model/practice/profiling/data/generated-responses.json).
 
 Paired prefill timings recorded in the same **25 Nov 2026** Linux ARM64 run (dynamic sequence axis):
 
@@ -75,4 +75,4 @@ Standardized code benchmarks such as [**HumanEval**](https://arxiv.org/abs/2107.
 3. **Narrow functional coverage:** three one-parameter functions detect clear breaks but are not a general coding benchmark.
 4. **Containment vs. sandboxing:** AST allowlisting plus subprocesses cannot substitute for OS-level isolation.
 
-The machine-readable [run summary](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/content/small-language-model/practice/profiling/data/run-summary.json) records the measured scope, environment, source hashes, and limitations.
+The machine-readable [run summary](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/content/small-language-model/practice/profiling/data/run-summary.json) records the measured scope, environment, source hashes, and limitations.

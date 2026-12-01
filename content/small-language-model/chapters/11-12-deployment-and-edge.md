@@ -1,7 +1,7 @@
 # Ch. 11–12 · Deployment and Serving: Cloud, Laptop, and Android Edge
 
 **Presenter:** Fernando Souza  
-**Source material:** [Deployment folder (`chapters/11-12-deployment-and-edge/`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/tree/main/chapters/11-12-deployment-and-edge) · [Presentation notebook (`apresentacao_slms_deploy.ipynb`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/chapters/11-12-deployment-and-edge/apresentacao_slms_deploy.ipynb) · [Technical guide (`guia.md`, Portuguese)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/chapters/11-12-deployment-and-edge/guia.md)  
+**Source material:** [Deployment folder (`chapters/11-12-deployment-and-edge/`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/tree/docs/slm-profiling-wiki-20261125/chapters/11-12-deployment-and-edge) · [Presentation notebook (`apresentacao_slms_deploy.ipynb`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/chapters/11-12-deployment-and-edge/apresentacao_slms_deploy.ipynb) · [Technical guide (`guia.md`, Portuguese)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/chapters/11-12-deployment-and-edge/guia.md)  
 **Book reference:** Guglielmo Iozzia, *Domain-Specific Small Language Models* (Manning, 2026), Chapters 11 (*Deployment and serving*) and 12 (*Running on your laptop*).
 
 ---

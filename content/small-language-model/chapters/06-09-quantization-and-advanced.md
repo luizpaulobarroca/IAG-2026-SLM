@@ -1,7 +1,7 @@
 # Ch. 6 & 9 · Quantization Benchmark and Advanced Techniques
 
 **Presenter:** Gustavo Domingos de Oliveira  
-**Source material:** [Runnable notebook (`cap6e9_quantizacao_benchmark.ipynb`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/chapters/06-09-quantization-and-advanced/cap6e9_quantizacao_benchmark.ipynb)  
+**Source material:** [Runnable notebook (`cap6e9_quantizacao_benchmark.ipynb`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/chapters/06-09-quantization-and-advanced/cap6e9_quantizacao_benchmark.ipynb)  
 **Book reference:** Guglielmo Iozzia, *Domain-Specific Small Language Models* (Manning, 2026), Chapters 6 and 9.
 
 ---

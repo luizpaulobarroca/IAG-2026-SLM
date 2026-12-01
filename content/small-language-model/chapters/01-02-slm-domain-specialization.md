@@ -1,7 +1,7 @@
 # Ch. 1–2 · Small Language Models and Domain Specialization
 
 **Presenter:** Geraldo de Oliveira Santos Neves Neto  
-**Source material:** [Runnable notebook (`notebook-geraldo-cap1e2.ipynb`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/chapters/01-02-slm-and-domain-specialization/notebook-geraldo-cap1e2.ipynb)  
+**Source material:** [Runnable notebook (`notebook-geraldo-cap1e2.ipynb`)](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/chapters/01-02-slm-and-domain-specialization/notebook-geraldo-cap1e2.ipynb)  
 **Book reference:** Guglielmo Iozzia, *Domain-Specific Small Language Models* (Manning, 2026), Chapters 1 and 2.
 
 ## Presentation Slides
@@ -97,7 +97,7 @@ h = W_0 * x + (alpha / r) * B * A * x
 
 ## Hands-On Experiment · Specializing BERTimbau with LoRA
 
-The accompanying notebook ([`notebook-geraldo-cap1e2.ipynb`](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/main/chapters/01-02-slm-and-domain-specialization/notebook-geraldo-cap1e2.ipynb)) specializes a Portuguese encoder SLM for 3-class sentiment analysis (`positive`, `neutral`, `negative`):
+The accompanying notebook ([`notebook-geraldo-cap1e2.ipynb`](https://github.com/luizpaulobarroca/IAG-2026-SLM/blob/docs/slm-profiling-wiki-20261125/chapters/01-02-slm-and-domain-specialization/notebook-geraldo-cap1e2.ipynb)) specializes a Portuguese encoder SLM for 3-class sentiment analysis (`positive`, `neutral`, `negative`):
 
 - **Base model:** `neuralmind/bert-base-portuguese-cased` (BERTimbau), **108,925,443 parameters** (~109M — ~64x smaller than a 7B LLM).
 - **Dataset:** `tyqiangz/multilingual-sentiments` (`portuguese` split: 1,839 train / 500 test evaluated, `max_length = 128`, `SEED = 42`).
